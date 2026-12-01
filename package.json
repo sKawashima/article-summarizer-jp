@@ -74,7 +74,7 @@
     "@types/blessed": "^0.1.25",
     "blessed": "^0.1.81",
     "chalk": "^5.4.1",
-    "commander": "^14.0.0",
+    "commander": "^15.1.0",
     "configstore": "^8.0.0",
     "html-escaper": "^3.0.3",
     "inquirer": "^14.0.2",
