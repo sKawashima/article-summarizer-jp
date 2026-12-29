@@ -70,7 +70,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
-    "@extractus/article-extractor": "^8.0.19",
+    "@extractus/article-extractor": "^9.0.1",
     "@types/blessed": "^0.1.25",
     "blessed": "^0.1.81",
     "chalk": "^5.4.1",
